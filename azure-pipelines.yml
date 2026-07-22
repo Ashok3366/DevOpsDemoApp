@@ -12,7 +12,20 @@ steps:
     Contents: '**'
     TargetFolder: '$(Build.ArtifactStagingDirectory)'
 
+- task: ArchiveFiles@2
+  inputs:
+    rootFolderOrFile: '$(Build.SourcesDirectory)'
+    includeRootFolder: false
+    archiveType: zip
+    archiveFile: '$(Build.ArtifactStagingDirectory)/website.zip'
+
 - task: PublishBuildArtifacts@1
   inputs:
     PathtoPublish: '$(Build.ArtifactStagingDirectory)'
     ArtifactName: 'website'
+
+- task: AzureWebApp@1
+  inputs:
+    azureSubscription: 'AzureDemoConnection'
+    appName: 'ashok-devops-demo-2026'
+    package: '$(Build.ArtifactStagingDirectory)/website.zip'
