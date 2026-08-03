@@ -1,0 +1,9 @@
+{
+  "name": "ashok-devops-demo-2026",
+  "version": "1.0.0",
+  "description": "Static website deployed to Azure App Service using Azure DevOps CI/CD",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
