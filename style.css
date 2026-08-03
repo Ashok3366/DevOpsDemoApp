@@ -1,35 +1,27 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6f8;
-    text-align: center;
-    margin-top: 50px;
+    margin: 40px;
+    background-color: #f4f6f9;
 }
 
 h1 {
     color: #0078D4;
 }
 
-p {
-    font-size: 18px;
-    color: #333;
-}
-
 button {
     background-color: #0078D4;
     color: white;
     border: none;
-    padding: 12px 20px;
-    border-radius: 5px;
+    padding: 10px 20px;
     cursor: pointer;
+    border-radius: 5px;
     font-size: 16px;
 }
 
 button:hover {
-    background-color: #005ea6;
+    background-color: #005A9E;
 }
 
 #status {
     margin-top: 20px;
-    font-weight: bold;
-    color: green;
 }

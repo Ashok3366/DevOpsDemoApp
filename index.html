@@ -1,22 +1,27 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Azure DevOps Demo App</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Azure DevOps CI/CD Demo Project</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<h1>Azure DevOps CI/CD Demo Project</h1>
+    <h1>Azure DevOps CI/CD Demo Project</h1>
 
-<p>
-This website demonstrates CI/CD deployment using GitHub,
-Azure DevOps, Azure App Service and Application Insights.
-</p>
+    <p>
+        This website demonstrates CI/CD deployment using GitHub, Azure DevOps,
+        Azure App Service and Application Insights.
+    </p>
 
-<button>
-Verify Deployment
-</button>
+    <button onclick="verifyDeployment()">
+        Verify Deployment
+    </button>
+
+    <p id="status"></p>
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>
